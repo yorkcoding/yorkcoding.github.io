@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12",
+    "text": "Finished Predicting LLM Task Success with Neural IRT, a 4-person team entry to the Stanford AIMS Predictive AI Evaluation Competition (NeurIPS 2026)."
+  },
+  {
+    "date": "2026-12",
+    "text": "Finished Privileged-Hint Self-Training for LLM Planning, leading a 4-person team.",
+    "link": "https://github.com/yorkcoding/privileged-hint-planning"
+  },
+  {
+    "date": "2026-10",
+    "text": "Built the CAD Geometry Pipeline, which converts STEP CAD models to meshes and checks each one against the exact geometry.",
+    "link": "https://github.com/yorkcoding/CAD-geometry-pipeline"
+  },
+  {
+    "date": "2026-05",
+    "text": "Graduated from Virginia Tech with a B.S. in Computer Science and a B.S. in Computational Modeling & Data Analytics."
+  },
+  {
+    "date": "Fall 2025",
+    "text": "LandLink, a mobile game I co-developed, won 1st Place, People's Choice at the VT Undergraduate Research Symposium."
+  }
+]

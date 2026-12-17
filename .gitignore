@@ -1,0 +1,6 @@
+﻿# Never commit a resume under its original filename; the site serves only resume.pdf (no phone number).
+Nicholas_York_Resume*.pdf
+
+# Full-size original photo; the site uses the optimized headshot.webp.
+headshot.jpg
+headshot.jpeg

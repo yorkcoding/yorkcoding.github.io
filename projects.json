@@ -1,0 +1,203 @@
+[
+  {
+    "title": "TGKit: Context Restriction for LLM Coding Agents",
+    "area": [
+      "LLMs & Agents"
+    ],
+    "dates": "Spring 2026",
+    "status": "complete",
+    "tech": [
+      "Go",
+      "TypeScript",
+      "C"
+    ],
+    "summary": "Co-developed an open-source system that restricts LLM coding agents to user-tagged code regions.",
+    "highlights": [
+      "Cut input tokens by up to 83% while preserving or improving output quality; co-authored paper in preparation.",
+      "Carried out the OpenCode agent integration (TypeScript) and its evaluation across 5 programming languages: built a /tags context-selection UI and a tag-integrity mechanism that fixed a context-occlusion failure mode.",
+      "Result: 37.8% fewer input tokens and an 8.6× faster fork/join benchmark vs. the unrestricted baseline."
+    ],
+    "chart": {
+      "title": "Input tokens vs. the unrestricted baseline, OpenCode evaluation (37.8% fewer)",
+      "max": 100,
+      "bars": [
+        {
+          "label": "Unrestricted baseline",
+          "value": 100,
+          "text": "100%"
+        },
+        {
+          "label": "With TGKit",
+          "value": 62.2,
+          "text": "62.2%",
+          "highlight": true
+        }
+      ]
+    },
+    "featured": true
+  },
+  {
+    "title": "Predicting LLM Task Success with Neural IRT",
+    "area": [
+      "ML & Evaluation"
+    ],
+    "dates": "Sep 2026 – Dec 2026",
+    "status": "complete",
+    "team": "4-person team",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Keras",
+      "SBERT"
+    ],
+    "summary": "A two-branch neural item response theory model with CAVIA-style test-time adaptation, built on a 4-person team for the Stanford AIMS Predictive AI Evaluation Competition (NeurIPS 2026).",
+    "highlights": [
+      "The final model halved Brier score vs. a coin-flip baseline on held-out questions (0.124 vs. 0.250).",
+      "Developed an FNN baseline on SBERT question embeddings with compressed 16-dim subject-name embeddings, cutting leave-one-benchmark-out validation Brier 15% (0.346 → 0.295) with the lowest cross-benchmark variance of the team's four variants.",
+      "As evaluation coordinator, audited two evaluation pipelines, caught inconsistent averaging (seed mean vs. ensemble, pooled vs. per-benchmark), and rebuilt like-for-like results and per-benchmark variance tables for the final paper."
+    ],
+    "chart": {
+      "title": "Brier score on held-out questions (lower is better)",
+      "bars": [
+        {
+          "label": "Coin-flip baseline",
+          "value": 0.25,
+          "text": "0.250"
+        },
+        {
+          "label": "Final model",
+          "value": 0.124,
+          "text": "0.124",
+          "highlight": true
+        }
+      ]
+    },
+    "featured": true
+  },
+  {
+    "title": "Privileged-Hint Self-Training for LLM Planning",
+    "area": [
+      "LLMs & Agents",
+      "ML & Evaluation"
+    ],
+    "repo": "privileged-hint-planning",
+    "dates": "Oct 2026 – Dec 2026",
+    "status": "complete",
+    "team": "4-person team, lead",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Hugging Face",
+      "LoRA"
+    ],
+    "summary": "Led a 4-person team building an LLM self-training pipeline in which Qwen2.5-1.5B wrote Blocks World plans from partial gold-plan hints, a PDDL validator (VAL) filtered them, and LoRA SFT trained hint-free models.",
+    "highlights": [
+      "Ran all experiments on one RTX 4080 SUPER (9 fine-tuned models, 3 seeds); fixed an fp16 NaN bug via bfloat16.",
+      "Found self-generated plans matched gold 92–100% of the time; more data drove gains (0% → 17.6% solve rate)."
+    ],
+    "featured": true
+  },
+  {
+    "title": "CAD Geometry Pipeline",
+    "area": [
+      "Systems & Tooling"
+    ],
+    "repo": "CAD-geometry-pipeline",
+    "dates": "Oct 2026",
+    "status": "complete",
+    "tech": [
+      "Python",
+      "CadQuery/OpenCascade",
+      "trimesh",
+      "pytest"
+    ],
+    "summary": "A pipeline that loads STEP CAD models, converts them to STL/OBJ/GLB meshes and checks each one against the exact geometry.",
+    "highlights": [
+      "Compares volume, surface area, bounding box and watertightness against the source geometry, with pytest round-trip checks at 1% tolerance across 108 conversions.",
+      "Used generated parts as a control group and flagged 21 of 30 real-world files (from NIST and McMaster-Carr): 14 were hairline cracks with ≤0.21% volume error and 7 had other issues; the other 9 passed every check."
+    ],
+    "chart": {
+      "type": "stacked",
+      "title": "30 real-world files: most flagged files were hairline cracks with accurate geometry",
+      "segments": [
+        {
+          "label": "Passed every check",
+          "value": 9,
+          "text": "9 files",
+          "tone": "good"
+        },
+        {
+          "label": "Hairline cracks, ≤0.21% volume error",
+          "value": 14,
+          "text": "14 files",
+          "tone": "mild"
+        },
+        {
+          "label": "Other issues",
+          "value": 7,
+          "text": "7 files",
+          "tone": "other"
+        }
+      ]
+    },
+    "featured": true
+  },
+  {
+    "title": "Fork/Join Thread Pool",
+    "area": [
+      "Systems & Tooling"
+    ],
+    "dates": "Oct 2024",
+    "status": "complete",
+    "team": "Partner project",
+    "tech": [
+      "C",
+      "POSIX Threads"
+    ],
+    "summary": "A work-stealing thread pool in C, built with a partner.",
+    "highlights": [
+      "Per-worker queues, randomized stealing, helping while waiting on stolen tasks, and CPU pinning.",
+      "Posted the fastest student time on the course's all-time scoreboard: 15.57 s across 5 parallel benchmarks at 32 threads, beating the professor's reference implementation."
+    ],
+    "featured": true
+  },
+  {
+    "title": "LandLink: Collaborative Nature Exploration Game",
+    "area": [
+      "Full-Stack"
+    ],
+    "dates": "Fall 2025",
+    "status": "complete",
+    "tech": [
+      "React",
+      "FastAPI",
+      "MongoDB"
+    ],
+    "award": "1st Place, People's Choice, VT Undergraduate Research Symposium",
+    "summary": "Co-developed a mobile game that strengthens long-distance relationships through shared plant discovery.",
+    "highlights": [
+      "Designed and built the MongoDB data layer behind paired user accounts, shared virtual gardens, GPS-tagged discoveries and audio stories."
+    ],
+    "featured": false
+  },
+  {
+    "title": "Education En(AI)bled",
+    "area": [
+      "Full-Stack"
+    ],
+    "dates": "May 2024 – May 2025",
+    "status": "complete",
+    "tech": [
+      "React",
+      "Flask",
+      "LangChain",
+      "SQLite",
+      "OpenAI API"
+    ],
+    "summary": "An AI-powered educational platform with context-aware personalized content generation and secure user accounts.",
+    "highlights": [
+      "The concept was selected as the foundation for a CS senior capstone project, which I mentored through Spring 2025 as the original author."
+    ],
+    "featured": false
+  }
+]
